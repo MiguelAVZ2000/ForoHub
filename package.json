@@ -1,0 +1,12 @@
+{
+  "name": "forohub",
+  "version": "1.0.0",
+  "description": "ForoHub - Challenge Alura Back End",
+  "scripts": {
+    "start": "mvnw.cmd spring-boot:run",
+    "build": "mvnw.cmd clean install",
+    "test": "mvnw.cmd test"
+  },
+  "author": "MiguelVargas",
+  "license": "ISC"
+}
